@@ -1,0 +1,5 @@
+{
+  "name": "File Manager Pro (Android UI)",
+  "description": "A feature-rich, Material Design 3 inspired file management application featuring storage analysis, smart categories, app management, and a secure vault, built with React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
